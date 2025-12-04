@@ -1,0 +1,381 @@
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --header-height: 80px;
+}
+
+body {
+  margin: 0;
+  padding: 0;  
+  font-family: Arial, sans-serif;
+  position: relative;
+  background-color: rgb(236, 227, 200);
+  padding-top: 0px;
+}
+/*ESTILOS CABECERA*/
+
+.barra {
+  display: flex;
+  flex-direction: row;
+  height: 80px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #a59e44ff;
+  padding: 20px;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  height: 20px;
+  width: 20px;
+  object-fit: cover;
+}
+
+.navbar {  
+  width: 75%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 10px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+nav ul.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+nav ul.menu>li {
+  position: relative;
+}
+
+nav a {
+  color: rgb(133, 74, 27);
+  font-size: 40px;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 20px;
+  padding: 10px 15px;
+  display: block;
+}
+
+nav ul.submenu {
+  list-style: none;
+  padding-left: 0;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: rgba(165, 158, 68, 0.4);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(4px);
+  display: none;
+  min-width: 160px;
+  z-index: 1000;
+}
+
+nav ul.submenu li a {
+  padding: 10px;
+  font-size: 17px;
+  color: rgb(133, 74, 27);
+}
+
+nav li.dropdown:hover>.submenu {
+  display: block;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+/*TERMINA CABECERA*/
+
+.inicio {
+  position: relative;
+  width: 100%;
+  height: calc(100dvh - var(--header-height));
+  margin-top: var(--header-height);
+  display: inline-block;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+}
+
+.texto {
+  font-family: Montserrat;
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 85%;
+  max-width: 900px;
+  background: rgba(216, 203, 168, 0.55);
+  padding: 35px 45px;
+  border-radius: 12px;
+  backdrop-filter: blur(3px);
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(131, 166, 155, 0.45);
+}
+
+/* Título */
+.texto h2 {
+  font-family: Montserrat;
+  text-align: center;
+  color:  rgb(109, 61, 22); 
+  text-shadow: 2px 2px 6px rgb(53, 56, 48); 
+  margin-top: auto;
+  margin-bottom: 15px;
+  font-size: 3.2rem;
+}
+
+/* Texto */
+.texto p {
+  font-size: 1.15rem;
+  color: #2E2E2E;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.inicio img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.main h1 {
+  font-size: 45px;
+  color: rgb(109, 61, 22);
+  text-shadow: 2px 2px 6px rgb(133, 74, 27);  
+  text-align: center;
+  align-items: center;
+}
+
+@supports not (height: 100dvh) {
+  .inicio {
+    height: calc(100vh - var(--header-height));
+  }
+}
+
+@media (max-width: 600px) {
+  .contenedor-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  nav a {
+    display: block;
+    margin: 5px 0;
+  }
+}
+
+.cuerpo-container {
+  margin-top: 5%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.titulo-th {
+  width: 100%;
+  padding: 75px 0;  
+  background-image: url("img/pla2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+.therap {
+  background-color: rgba(222, 210, 180, 0.55);
+  padding: 80px;
+  border-radius: 18px;
+  max-width: 90%;
+  margin: 40px auto;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.therap a {
+  color: rgb(133, 74, 27);
+  font-size: 40px;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.therap a:hover {
+  text-decoration: wavy;
+}
+
+.therap p {
+  font-size: 1.15rem;
+  color: #2E2E2E;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.titulo-ss {  
+  width: 100%;
+  padding: 75px 0;
+  background-image: url("img/pla2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+.ses {
+  background-color: rgba(222, 210, 180, 0.55);
+  padding: 80px;
+  border-radius: 18px;
+  max-width: 90%;
+  margin: 40px auto;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ses a {
+  color: rgb(133, 74, 27);
+  font-size: 40px;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.ses a:hover {
+  text-decoration: wavy;
+}
+
+.ses p {
+  font-size: 1.15rem;
+  color: #2E2E2E;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.dudas {
+  background-color: rgba(222, 210, 180, 0.55);
+  padding: 40px;
+  border-radius: 18px; 
+  margin: 40px auto;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dudas p {
+  font-size: 1.15rem;
+  color: #2E2E2E;
+  line-height: 1.2;
+  text-align: justify;
+}
+
+/*ESTILOS PIE*/
+.pie {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 20px 10px;
+  background-color: #a59e44ff;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* LOGO */
+.logtransp {
+  width: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logtransp img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* DATOS */
+.datos {
+  display: flex;
+  justify-content: center;
+  height: 150px;
+  width: 500px;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.datos a {
+  color: #854a1b;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: bold;
+}
+
+/* LEGAL */
+.legal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 8px;
+  width: 260px;
+  height: 150px;
+  color: #854a1b;
+}
+
+.legal a {
+  color: #854a1b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.legal p {
+  font-size: 0.85rem;
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* REDES */
+.redes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  height: 150px;
+  width: 500px;
+}
+
+.redes i {
+  font-size: 45px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .pie {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .datos,
+  .legal {
+    align-items: center;
+  }
+}
